@@ -24,9 +24,14 @@ Plus a **backup reflex**: when you say "I'm closing", sync code + memory to git.
 
 ## Quick start
 ```bash
-# copy the template into your own workspace root
-cp -r template/ ~/your-workspace/
-# then fill in REGISTRY.md and your first project
+# 1. download this repo
+git clone https://github.com/lvnterdem-png/dossier.git
+
+# 2. copy the template into your own workspace folder
+#    (replace ~/my-workspace with wherever your projects live)
+cp -r dossier/template/ ~/my-workspace/
+
+# 3. fill in REGISTRY.md and your first project
 ```
 See [`docs/setup.md`](docs/setup.md) for the step-by-step.
 
