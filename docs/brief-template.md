@@ -22,3 +22,4 @@ The last line is the most valuable: when the agent **asks before starting**, the
 - Put **what failed before** in "Avoid" so the agent doesn't bring it back.
 - For big work, ask for a **plan first**, approve it, then start.
 - If the result is off, **fix the brief, not the output** — a corrected brief is ready for next time.
+- Keep it short — **link or reference** long material (files, logs, outputs) instead of pasting it in.
