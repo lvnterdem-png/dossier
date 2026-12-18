@@ -2,6 +2,8 @@
 
 A file-based system for running **many projects with AI coding agents** — without re-explaining your context in every new chat.
 
+*Version **v0.2** · updated 2026-12-18 · see [CHANGELOG](CHANGELOG.md)*
+
 > A *dossier* is an organized folder of everything known about a subject. Here, every project keeps its own dossier, so your agents pick up exactly where you left off.
 
 ## The problem
