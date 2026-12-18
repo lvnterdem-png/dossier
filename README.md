@@ -24,16 +24,19 @@ Plus a **backup reflex**: when you say "I'm closing", sync code + memory to git.
 
 ## Quick start
 ```bash
-# 1. download this repo
-git clone https://github.com/lvnterdem-png/dossier.git
+# 1. download Dossier once (anywhere — here, your home folder)
+cd ~ && git clone https://github.com/lvnterdem-png/dossier.git
 
-# 2. copy the template into your own workspace folder
-#    (replace ~/my-workspace with wherever your projects live)
-cp -r dossier/template/ ~/my-workspace/
+# 2. go into YOUR workspace (where your projects live) —
+#    the ONLY line you edit with your own path
+cd ~/path/to/your-workspace
 
-# 3. fill in REGISTRY.md and your first project
+# 3. copy the template here (REGISTRY.md, launcher.sh, projects/, shared-memory/)
+cp -r ~/dossier/template/. .
+
+# 4. fill in REGISTRY.md and add your first project
 ```
-See [`docs/setup.md`](docs/setup.md) for the step-by-step.
+Run steps 3–4 from **inside your workspace** (that's why they use the current folder, no path to retype). See [`docs/setup.md`](docs/setup.md) for the step-by-step.
 
 ## When to use it / when to skip
 - **Use it** if you have several ongoing projects, repeat the same kind of work, or use multiple AI tools.
